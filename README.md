@@ -171,9 +171,6 @@
 ---
 
 ## 👤 Автор
-
-**Стасевский Виктор Игоревич**
-ФГБОУ ВО СибГМУ Минздрава России, Томск
 ✉️ victorstasevsky@gmail.com
 GitHub: [SVPROFF](https://github.com/SVPROFF)
 

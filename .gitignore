@@ -1,0 +1,11 @@
+# Windows junk
+Thumbs.db
+desktop.ini
+*.lnk
+
+# System files
+.DS_Store
+
+# CAD/printer temp files
+*.gcode
+*.3mf.bak
